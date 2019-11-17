@@ -3,7 +3,7 @@ Welcome to the histcite_pro_use wiki!
 说明
 
 *  **all_focus_paper_20191118**
-博士阶段所有读过的文献，里面有截图
+博士阶段所有分享读过的文献，里面有截图
 
 ![](https://github.com/oneway3124/histcite_pro_use/blob/master/all_focus_paper_20191118/allfocus_paper_since2017.png)
 
@@ -15,4 +15,11 @@ Welcome to the histcite_pro_use wiki!
 * **NILM_wos_210_20191118**
 所有NILM方向的210篇论文
 ![](https://github.com/oneway3124/histcite_pro_use/blob/master/NILM_wos_210_20191118/nonintrusive%20load%20monitoring_210_wos_20191117_lcs100.png)
+
+* **NILM_shared_paper_20191118**
+博士阶段所有分享的NILM相关的论文
+![](https://github.com/oneway3124/histcite_pro_use/blob/master/NILM_shared_paper_20191118/nilm_shared_20191118.png)
+
+
+
 
