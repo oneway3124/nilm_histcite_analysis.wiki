@@ -74,5 +74,8 @@ NILM Dashboard: A Power System Monitor for Electromechanical Equipment Diagnosti
 IEEE TRANSACTIONS ON INDUSTRIAL INFORMATICS. 2019 MAR; 15 (3): 1405-1414
 LCR: 1   CR: 30   LCS: 0   GCS: 2   OCS:  
 
+* **DSLA 参考文献分析**
+![](https://github.com/oneway3124/histcite_pro_use/blob/master/Lolicalization_readed_paper_20191118_merge_DLSA/merge_dlsa_map.png)
+
 
 
