@@ -20,6 +20,9 @@ Welcome to the histcite_pro_use wiki!
 博士阶段所有分享的NILM相关的论文
 ![](https://github.com/oneway3124/histcite_pro_use/blob/master/NILM_shared_paper_20191118/nilm_shared_20191118.png)
 
+* **NILM readed paper**
+![](https://github.com/oneway3124/histcite_pro_use/blob/master/NILM_readed_paper_20191118/NILM_20191117082423.png)
+
 
 
 
