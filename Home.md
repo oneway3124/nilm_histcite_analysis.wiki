@@ -31,9 +31,47 @@ Welcome to the histcite_pro_use wiki!
 
 
 * **NILM_readed_paper_20191118**
-![](https://github.com/oneway3124/histcite_pro_use/blob/master/NILM_readed_paper_20191118/why%20share%20sparse%20nilm.png)
+![](https://github.com/oneway3124/histcite_pro_use/blob/master/NILM_readed_paper_20191118/why%20share%20sparse%20nilm%20nolabel.png)
 
 图中1为经典的hart教授的论文，3为本次要将的论文SparseNILM,可以复现，2018这篇文章是已经复现的NILD weikong的论文
+
+Nodes: 7, Links: 4
+ LCS, top 30; Min: 0, Max: 3 (LCS scaled) 
+
+1. 1 HART GW
+NONINTRUSIVE APPLIANCE LOAD MONITORING
+PROCEEDINGS OF THE IEEE. 1992 DEC; 80 (12): 1870-1891
+LCR: 0   CR: 43   LCS: 3   GCS: 931   OCS:  
+
+2. 2 DeBruin S, Ghena B, Kuo YS, Dutta P
+PowerBlade: A Low-Profile, True-Power, Plug-Through Energy Meter
+SENSYS'15: PROCEEDINGS OF THE 13TH ACM CONFERENCE ON EMBEDDED NETWORKED SENSOR SYSTEMS. 2015; : 17-29
+LCR: 0   CR: 14   LCS: 0   GCS: 8   OCS:  
+
+3. 3 Makonin S, Popowich F, Bajic IV, Gill B, Bartram L
+Exploiting HMM Sparsity to Perform Online Real-Time Nonintrusive Load Monitoring
+IEEE TRANSACTIONS ON SMART GRID. 2016 NOV; 7 (6): 2575-2585
+LCR: 1   CR: 21   LCS: 1   GCS: 58   OCS:  
+
+4. 4 Lu CX, Li Y, Zhao PJ, Chen CH, Xie LH, et al.
+Simultaneous Localization and Mapping with Power Network Electromagnetic Field
+MOBICOM'18: PROCEEDINGS OF THE 24TH ANNUAL INTERNATIONAL CONFERENCE ON MOBILE COMPUTING AND NETWORKING. 2018; : 607-622
+LCR: 0   CR: 53   LCS: 0   GCS: 2   OCS:  
+
+5. 5 Kong WC, Dong ZY, Ma J, Hill DJ, Zhao JH, et al.
+An Extensible Approach for Non-Intrusive Load Disaggregation With Smart Meter Data
+IEEE TRANSACTIONS ON SMART GRID. 2018 JUL; 9 (4): 3362-3372
+LCR: 2   CR: 29   LCS: 0   GCS: 22   OCS:  
+
+6. 6 Sun MY, Wang Y, Strbac G, Kang CQ
+Probabilistic Peak Load Estimation in Smart Cities Using Smart Meter Data
+IEEE TRANSACTIONS ON INDUSTRIAL ELECTRONICS. 2019 FEB; 66 (2): 1608-1618
+LCR: 0   CR: 27   LCS: 0   GCS: 7   OCS:  
+
+7. 7 Aboulian A, Green DH, Switzer JF, Kane TJ, Bredariol GV, et al.
+NILM Dashboard: A Power System Monitor for Electromechanical Equipment Diagnostics
+IEEE TRANSACTIONS ON INDUSTRIAL INFORMATICS. 2019 MAR; 15 (3): 1405-1414
+LCR: 1   CR: 30   LCS: 0   GCS: 2   OCS:  
 
 
 
