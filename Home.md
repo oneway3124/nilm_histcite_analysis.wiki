@@ -7,7 +7,7 @@ Welcome to the histcite_pro_use wiki!
 
 ![](https://github.com/oneway3124/histcite_pro_use/blob/master/all_focus_paper_20191118/allfocus_paper_since2017.png)
 
-2. **cly_yyb_wlx_report_20191118**
+* 2. **cly_yyb_wlx_report_20191118**
 我们IOT实验的几位大佬
 
 ![](https://github.com/oneway3124/histcite_pro_use/blob/master/cly_yyb_wlx_report_20191118/chenliangyin_wos_histcite.png)
