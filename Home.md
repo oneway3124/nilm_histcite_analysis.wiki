@@ -78,4 +78,8 @@ LCR: 1   CR: 30   LCS: 0   GCS: 2   OCS:
 ![](https://github.com/oneway3124/histcite_pro_use/blob/master/Lolicalization_readed_paper_20191118_merge_DLSA/merge_dlsa_map.png)
 
 [汇聚中心的文章链接](https://www.sciencedirect.com/science/article/pii/S0140366412001648?via%3Dihub)
+
 [Minho Jo  KIIS主编](https://www.researchgate.net/profile/Minho_Jo)
+
+所有3篇的论文的引用文献图
+![](https://github.com/oneway3124/histcite_pro_use/blob/master/DSLA_SCBMC_RollingStone_ref_map_20191118.png)
