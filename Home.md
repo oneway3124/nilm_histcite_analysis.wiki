@@ -12,8 +12,6 @@ Welcome to the histcite_pro_use wiki!
 
 陈老师的论文
 
-![](https://github.com/oneway3124/histcite_pro_use/blob/master/cly_yyb_wlx_report_20191118/chenliangyin_wos_histcite.png)
-
 杨老师的论文
 
 ![](https://github.com/oneway3124/histcite_pro_use/blob/master/cly_yyb_wlx_report_20191118/yangyanbing_wos_20_20191117.png)
@@ -23,11 +21,15 @@ Welcome to the histcite_pro_use wiki!
 
 * **NILM_shared_paper_20191118**
 博士阶段所有分享的NILM相关的论文
+
 ![](https://github.com/oneway3124/histcite_pro_use/blob/master/NILM_shared_paper_20191118/nilm_shared_20191118.png)
 
 * **NILM readed paper**
 
 ![](https://github.com/oneway3124/histcite_pro_use/blob/master/NILM_readed_paper_20191118/NILM_20191117082423.png)
+
+NILM20191120
+![](https://github.com/oneway3124/histcite_pro_use/blob/master/NILM_readed_paper_20191119/NILM_20191119_map.png)
 
 
 * **NILM_readed_paper_20191118**
@@ -82,4 +84,5 @@ LCR: 1   CR: 30   LCS: 0   GCS: 2   OCS:
 [Minho Jo  KIIS主编](https://www.researchgate.net/profile/Minho_Jo)
 
 所有3篇的论文的引用文献图
+
 ![](https://github.com/oneway3124/histcite_pro_use/blob/master/DSLA_SCBMC_RollingStone_ref_map_20191118.png)
