@@ -37,6 +37,7 @@ Welcome to the histcite_pro_use wiki!
 **NILM20191120**
 
 ![](https://github.com/oneway3124/histcite_pro_use/blob/master/NILM_readed_paper_20191119/NILM_20191119_map.png)
+![](https://github.com/oneway3124/nilm_histcite_analysis/blob/master/NILM_readed_paper_20191125/why%20share%20sparse%20nilm%20nolabelsmall.png)
 
 图中1为经典的hart教授的论文，3为本次要将的论文SparseNILM,可以复现，2018这篇文章是已经复现的NILD weikong的论文
 
